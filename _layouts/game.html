@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} - Games I Made</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <a href="../index.html" class="back-button">← Back to Games List</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>{{ page.title }}</h1>
+        <img src="../covers/{{ page.cover }}" alt="Cover Image of {{ page.title | escape }}" class="cover-image">
+
+        <div class="details-ratings-row">
+            <div class="info-section game-jam-details">
+                <h2>Game Jam Details</h2>
+                <p><strong>Game Jam:</strong> {{ page.jam }}</p>
+                <p><strong>Theme:</strong> {{ page.theme }}</p>
+                <p><strong>Date:</strong> {{ page.released }}</p>
+                <p><strong>Created by:</strong> {{ page.created_by }}</p>
+                {%- for detail in page.extra_details %}
+                <p><strong>{{ detail[0] }}:</strong> {{ detail[1] }}</p>
+                {%- endfor %}
+            </div>
+
+            <div class="info-section ratings">
+                <h2>Ratings & Reviews</h2>
+                {%- if page.ratings %}
+                <table>
+                    <thead>
+                        <tr>
+                            {%- for column in page.ratings.columns %}
+                            <th>{{ column }}</th>
+                            {%- endfor %}
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {%- for row in page.ratings.rows %}
+                        <tr>
+                            {%- for cell in row %}
+                            <td>{{ cell }}</td>
+                            {%- endfor %}
+                        </tr>
+                        {%- endfor %}
+                    </tbody>
+                </table>
+                {%- else %}
+                <p>Not provided</p>
+                {%- endif %}
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>Description</h2>
+{{ content }}
+        </div>
+
+        {%- if page.screenshots %}
+
+        <div class="info-section">
+            <h2>Screenshots & Images</h2>
+            <div class="game-images-gallery">
+                {%- for image in page.screenshots %}
+                <img src="media/{{ image }}" alt="Screenshot {{ forloop.index }} of {{ page.title | escape }}">
+                {%- endfor %}
+            </div>
+        </div>
+        {%- endif %}
+
+        {%- if page.links %}
+
+        <div class="info-section">
+            <h2>{{ page.links_heading | default: "Play The Game" }}</h2>
+            <div class="game-links">
+                {%- for link in page.links %}
+                <a href="{{ link.url }}" target="_blank">{{ link.text }}</a>
+                {%- endfor %}
+            </div>
+        </div>
+        {%- endif %}
+
+        {%- if page.comments %}
+
+        <div class="feedback info-section">
+            <h2>Feedback & Comments</h2>
+            {%- for comment in page.comments %}
+            <div class="feedback-comment">{{ comment }}</div>
+            {%- endfor %}
+        </div>
+        {%- endif %}
+
+    </div>
+
+</body>
+</html>

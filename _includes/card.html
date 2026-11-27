@@ -1,0 +1,10 @@
+		<a href="{{ include.game.url | remove_first: '/' }}" class="card-link">
+		    <div class="game-card">
+		        <img src="covers/{{ include.game.cover }}" alt="{{ include.game.title | escape }} Cover">
+		        <div class="card-content">
+		            <h3>{{ include.game.title }}</h3>
+		            <p>{{ include.game.jam }}</p>
+		            <p>{{ include.game.released }}</p>
+		        </div>
+		    </div>
+		</a>
