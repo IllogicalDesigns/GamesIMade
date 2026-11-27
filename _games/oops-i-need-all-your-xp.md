@@ -20,6 +20,9 @@ ratings:
 screenshots:
 - opps-I-need-all-your-xp-1.png
 - opps-I-need-all-your-xp-2.png
+links:
+- text: Play on Itch.io
+  url: https://illogicaldesigns.itch.io/project-slug-speech
 comments:
 - '"I loved the PS1 vibe from the graphics and the roguelite-esque powerups. Noticed a couple places where I got stuck in some objects but was able to wiggle my way out. Overall very unique entry, great work! Congrats and good luck!" - Copperhead Game Studios'
 - '"cool game, I wish I could play more but I kept running into a bug where everything just stopped, enemies, projectiles, exp, and timer" - Muhammad Mustafa'

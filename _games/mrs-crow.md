@@ -16,6 +16,9 @@ ratings:
   - [Playability, '2.000', '#1486']
 screenshots:
 - mrs-crow-1.gif
+links:
+- text: Play on Itch.io
+  url: https://illogicaldesigns.itch.io/mrs-crow
 comments:
 - '"Volume on the first screen!! GG on that move. Great sound design, effects and music. Adds to the creepy feel of the game. The train jiggly effect feels very good for what you were aiming with a dark but cute feel. Controls wouldn''t work for me on Firefox. Chrome wouldn''t load the game properly. I could click things, but couldn''t select the options I saw. Really love the character model and world for the game. Great job implementing your vision and having a unique theme interpretation." - Anonymous Judge'
 ---

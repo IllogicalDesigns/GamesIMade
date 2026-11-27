@@ -14,6 +14,9 @@ ratings:
   - [Overall, '3.738', '#151']
   - [Presentation, '3.906', '#189']
   - [Originality, '3.780', '#190']
+ links:
+- text: Play on Itch.io
+  url: https://illogicaldesigns.itch.io/wash-your-hands-please
 comments:
 - '"The main concept of this game was brilliant. The empty school setting was unsettling, I always felt something was just nearby waiting to scare us. Please add a story and more areas to solve." - JaswantKadu'
 - '"I like how this style creates the mood. Core mechanic is great, I would love to see more of its exploration." - matte'

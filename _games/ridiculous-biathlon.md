@@ -22,6 +22,9 @@ screenshots:
 - ridiculous-biathlon-1.png
 - ridiculous-biathlon-2.png
 - ridiculous-biathlon-3.png
+ links:
+- text: Play on Itch.io
+  url: https://illogicaldesigns.itch.io/godot-wild-jam-88
 comments:
 - '"It looks like you made a web build but forgot to click the button to tell itch to serve it to people as the web build" - rBrink21'
 - '"Yeah, it suffers from a bug where the player infinitely spins. I have not solved this. The build is meant to be hidden" - IllogicalDesigns (Developer)'
